@@ -1,0 +1,44 @@
+name: Build dev profile
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dev:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
+      - uses: bedrock-core/setup-regolith@1.0.1
+        with:
+          regolith-version: "1.5.2"
+
+      - name: Install filters
+        run: regolith install-all
+
+      - name: Build dev profile
+        env:
+          COM_MOJANG: ${{ runner.temp }}/com.mojang
+        run: |
+          mkdir -p "$COM_MOJANG"
+          regolith run dev
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dev-packs
+          path: ${{ runner.temp }}/com.mojang
+          if-no-files-found: error
