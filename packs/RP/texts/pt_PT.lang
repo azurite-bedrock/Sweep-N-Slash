@@ -18,6 +18,8 @@ sweepnslash.config.operator.debug=Ativar/desativar modo de depuração
 sweepnslash.config.operator.debug.tooltip=Alterna o modo de depuração para programadores e criadores. Imprime diversas informações no Registo de Conteúdo, e habilita o testador de DPS (evento de script 'sns:testdamage').
 
 sweepnslash.config.server.header=Opções do servidor
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=Exigir machados carregados para quebrar escudos
 sweepnslash.config.server.shieldbreak.tooltip=Se ativado, os machados desativam os escudos somente se a carga de recarga do atacante estiver acima de 84,8%%.
 sweepnslash.config.server.saturation=Cura por saturação

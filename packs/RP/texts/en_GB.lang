@@ -20,6 +20,8 @@ sweepnslash.config.operator.debug.tooltip=Debug mode toggle for developers and c
 
 ## Server Toggles
 sweepnslash.config.server.header=Server Toggles
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=Require Charged Axes to Break Shields
 sweepnslash.config.server.shieldbreak.tooltip=If enabled, axes disable shields only if the attacker's cooldown charge is above 84.8%%.
 sweepnslash.config.server.saturation=Saturation Healing

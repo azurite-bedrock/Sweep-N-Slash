@@ -111,6 +111,16 @@ export function configForm(player: Player): void {
             type: 'toggle',
             object: world,
             condition: op === true,
+            dynamicProperty: WorldProperties.Offhand,
+            text: { translate: 'sweepnslash.config.server.offhand' },
+            options: {
+                tooltip: { translate: 'sweepnslash.config.server.offhand.tooltip' },
+            } as ModalFormDataToggleOptions,
+        },
+        {
+            type: 'toggle',
+            object: world,
+            condition: op === true,
             dynamicProperty: WorldProperties.ShieldBreakSpecial,
             text: { translate: 'sweepnslash.config.server.shieldbreak' },
             options: {

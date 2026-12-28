@@ -18,6 +18,8 @@ sweepnslash.config.operator.debug=Aktivera/inaktivera felsökningsläge
 sweepnslash.config.operator.debug.tooltip=Felsökningsläge för utvecklare och skapare. Skriver ut diverse information i innehållsloggen och aktiverar DPS-testaren ('sns:testdamage' skripthändelse).
 
 sweepnslash.config.server.header=Serverinställningar
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=Kräv laddad yxattack för att bryta sköldar
 sweepnslash.config.server.shieldbreak.tooltip=Om aktiverat, deaktiverar yxor sköldar bara om angreparens avkylningstid är över 84,8%%.
 sweepnslash.config.server.saturation=Mättnadsläkning

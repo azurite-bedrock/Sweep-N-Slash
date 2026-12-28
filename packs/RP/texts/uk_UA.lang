@@ -18,6 +18,8 @@ sweepnslash.config.operator.debug=Увімкнути/Вимкнути Режим
 sweepnslash.config.operator.debug.tooltip=Перемикач режиму налагодження для розробників і творців. Виводить різну інформацію до Content Log та вмикає тестер DPS (подія скрипту 'sns:testdamage').
 
 sweepnslash.config.server.header=Параметри Сервера
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=Вимагати Заряджених Сокир для Розбиття Щитів
 sweepnslash.config.server.shieldbreak.tooltip=Якщо увімкнено, сокири вимикають щити лише якщо заряд охолодження атакуючого перевищує 84,8%%.
 sweepnslash.config.server.saturation=Відновлення через Насичення

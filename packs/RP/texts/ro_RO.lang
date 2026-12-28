@@ -20,6 +20,8 @@ sweepnslash.config.operator.debug.tooltip=Opțiune mod depanare pentru dezvoltat
 
 ## Server Toggles
 sweepnslash.config.server.header=Opțiuni avansate de server
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=Necesită topoare încărcate pentru a sparge scuturile
 sweepnslash.config.server.shieldbreak.tooltip=Dacă este activată, topoarele dezactivează scuturi doar dacă încărcarea cooldown-ului atacatorului este peste 84.8%.
 sweepnslash.config.server.saturation=Regenerare bazată pe saturație

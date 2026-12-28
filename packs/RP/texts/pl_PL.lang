@@ -18,6 +18,8 @@ sweepnslash.config.operator.debug=Włącz/Wyłącz tryb debugowania
 sweepnslash.config.operator.debug.tooltip=Przełącznik trybu debugowania dla deweloperów i twórców. Drukuje różne informacje w dzienniku zawartości i włącza tester DPS (zdarzenie skryptu 'sns:testdamage').
 
 sweepnslash.config.server.header=Przełączniki serwera
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=Wymagaj naładowanego topora do rozbicia tarczy
 sweepnslash.config.server.shieldbreak.tooltip=Jeśli włączone, topory wyłączają tarcze tylko wtedy, gdy ładunek atakującego przekracza 84.8%%.
 sweepnslash.config.server.saturation=Leczenie nasyceniem

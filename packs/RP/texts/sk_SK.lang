@@ -18,6 +18,8 @@ sweepnslash.config.operator.debug=Prepnúť režim ladenia
 sweepnslash.config.operator.debug.tooltip=Prepínač režimu ladenia pre vývojárov a tvorcov. Vypisuje rôzne informácie do protokolu obsahu a povoľuje tester DPS (skriptová udalosť 'sns:testdamage').
 
 sweepnslash.config.server.header=Prepínače servera
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=Vyžadovať nabitú sekeru na rozbití štítu
 sweepnslash.config.server.shieldbreak.tooltip=Ak je povolené, sekery vyraďujú štíty iba vtedy, keď je nabíjanie útočníka nad 84.8%%.
 sweepnslash.config.server.saturation=Liečenie nasýtením

@@ -20,6 +20,8 @@ sweepnslash.config.operator.debug.tooltip=给开发者准备的调试模式。�
 
 ## Server Toggles
 sweepnslash.config.server.header=服务器设置
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=需蓄力斧破盾
 sweepnslash.config.server.shieldbreak.tooltip=启用后，只有在攻击冷却完成度大于84.8%时斧头可以破盾
 sweepnslash.config.server.saturation=饱和度用于回血

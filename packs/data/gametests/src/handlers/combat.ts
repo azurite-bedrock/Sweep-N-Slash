@@ -14,15 +14,17 @@ import { shieldBlock } from '../combat/shields.ts';
 import { AttackCooldownManager } from '../combat/cooldown.ts';
 import { playerHitMap, lastAttackMap, rawDamageMap } from '../shared/entityState.ts';
 import { healthParticle } from '../ui/particles.ts';
-import { Game } from '../shared/game.ts';
+import { Game, WorldProperties } from '../shared/game.ts';
 
 export function registerCombatHandlers(): void {
     world.afterEvents.playerSwingStart.subscribe(({ player, swingSource }) => {
         if (!Game.isAddonEnabled()) return;
 
         const shieldCooldown = player.getItemCooldown('minecraft:shield');
-        player.startItemCooldown('minecraft:shield', shieldCooldown ? shieldCooldown : 5);
-        setLastShieldTime(player, system.currentTick);
+        if (!world.getDynamicProperty(WorldProperties.Offhand)) {
+            player.startItemCooldown('minecraft:shield', shieldCooldown ? shieldCooldown : 5);
+            setLastShieldTime(player, system.currentTick);
+        }
 
         if (swingSource !== EntitySwingSource.Attack) return;
         AttackCooldownManager.forPlayer(player).onSwing();

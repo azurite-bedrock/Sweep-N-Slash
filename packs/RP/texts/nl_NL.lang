@@ -18,6 +18,8 @@ sweepnslash.config.operator.debug=Foutopsporingsmodus in-/uitschakelen
 sweepnslash.config.operator.debug.tooltip=Schakelaar voor foutopsporingsmodus voor ontwikkelaars en makers. Drukt diverse informatie af in het Content Log en schakelt de DPS-tester in ('sns:testdamage' scriptgebeurtenis).
 
 sweepnslash.config.server.header=Serverinstellingen
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=Opgeladen bijlen vereist voor schildbreken
 sweepnslash.config.server.shieldbreak.tooltip=Indien ingeschakeld, deactiveren bijlen schilden alleen als de aanvalsoplaadtijd boven 84,8%% ligt.
 sweepnslash.config.server.saturation=Verzadigingsgenezing

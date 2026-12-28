@@ -20,6 +20,8 @@ sweepnslash.config.operator.debug.tooltip=개발자를 위한 디버그 모드�
 
 ## Server Toggles
 sweepnslash.config.server.header=서버 설정
+sweepnslash.config.server.offhand=보조 손 지원
+sweepnslash.config.server.offhand.tooltip=§a보조 손 지원 §r실험 기능이 활성화되어 있거나 보조 손 기능이 업데이트로 추가가 된 경우 이를 기반으로 애드온의 메커니즘을 조정하도록 합니다. §m보조 손 지원 기능이 활성화되어 있는 세계에서는 이 옵션을 활성화하는 것을 권장합니다.
 sweepnslash.config.server.shieldbreak=도끼 대 방패에 쿨다운 적용
 sweepnslash.config.server.shieldbreak.tooltip=도끼를 든 채로 방패를 공격할 때 공격 쿨다운이 84.8%% 이상인 경우에만 방패를 무력화하도록 합니다.
 sweepnslash.config.server.saturation=포만감 회복

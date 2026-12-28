@@ -18,6 +18,8 @@ sweepnslash.config.operator.debug=Hata Ayıklama Modunu Aç/Kapat
 sweepnslash.config.operator.debug.tooltip=Geliştiriciler ve içerik üreticileri için hata ayıklama modu değiştirici. Content Log'a çeşitli bilgiler yazdırır ve DPS test aracını etkinleştirir ('sns:testdamage' betik olayı).
 
 sweepnslash.config.server.header=Sunucu Seçenekleri
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=Kalkanları Kırmak için Şarjlı Balta Gereksin
 sweepnslash.config.server.shieldbreak.tooltip=Etkinleştirilirse, baltalar kalkanları yalnızca saldırganın bekleme süresi şarjı %%84,8'in üzerindeyse devre dışı bırakır.
 sweepnslash.config.server.saturation=Doygunluk ile İyileşme

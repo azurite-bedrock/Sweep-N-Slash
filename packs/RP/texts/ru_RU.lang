@@ -20,6 +20,8 @@ sweepnslash.config.operator.debug.tooltip=Переключатель режим�
 
 ## Server Toggles
 sweepnslash.config.server.header=Переключатели сервера
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=Для пробития щитов требуются заряженные топоры
 sweepnslash.config.server.shieldbreak.tooltip=Если включено то топоры пробивают щиты только в том случае если заряд перезарядки атакующего превышает 84,8%%.
 sweepnslash.config.server.saturation=Исцеление от насыщение

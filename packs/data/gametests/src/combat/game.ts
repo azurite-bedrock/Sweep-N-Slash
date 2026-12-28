@@ -1,14 +1,20 @@
-import { Player, system } from '@minecraft/server';
+import { Player, system, world } from '@minecraft/server';
 import { getStatus, setLastShieldTime } from '../shared/status.ts';
 import { getItemStats, itemHasFlag } from '../stats/item.ts';
 import { shield } from './shields.ts';
+import { WorldProperties } from '../shared/game.ts';
 
 export function tickGame(player: Player, currentTick: number, addonToggle: boolean): void {
     const status = getStatus(player);
     const { item } = getItemStats(player);
 
     // Shield delay check
-    if (!(shield(player) && !status.holdInteract)) {
+
+    if (world.getDynamicProperty(WorldProperties.Offhand)) {
+        if (!shield(player)) {
+            setLastShieldTime(player, currentTick);
+        }
+    } else if (!(shield(player) && !status.holdInteract)) {
         setLastShieldTime(player, currentTick);
     }
     const shieldTime = currentTick - status.lastShieldTime;

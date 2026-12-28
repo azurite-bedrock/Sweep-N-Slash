@@ -18,6 +18,8 @@ sweepnslash.config.operator.debug=切換偵錯模式
 sweepnslash.config.operator.debug.tooltip=給開發者與創作者使用的偵錯模式切換。所有資訊將顯示在內容記錄中，並啟用 DPS 測試器（'sns:testdamage' 腳本事件）。
 
 sweepnslash.config.server.header=伺服器設定
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=需蓄力的斧頭才能破盾
 sweepnslash.config.server.shieldbreak.tooltip=啟用後，只有在攻擊者的冷卻充能超過 84.8%% 時，斧頭才能使盾牌失效。
 sweepnslash.config.server.saturation=飽和度回血

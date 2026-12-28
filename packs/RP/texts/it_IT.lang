@@ -18,6 +18,8 @@ sweepnslash.config.operator.debug=Attiva/disattiva modalità debug
 sweepnslash.config.operator.debug.tooltip=Attiva la modalità debug per sviluppatori e creatori. Stampa varie informazioni nel Log dei contenuti, e abilita il tester DPS (evento script 'sns:testdamage').
 
 sweepnslash.config.server.header=Opzioni server
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=Richiedere asce cariche per rompere gli scudi
 sweepnslash.config.server.shieldbreak.tooltip=Se abilitato, le asce disabilitano gli scudi solo se la carica di ricarica dell'attaccante è superiore all'84,8%%.
 sweepnslash.config.server.saturation=Guarigione per saturazione

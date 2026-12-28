@@ -20,6 +20,8 @@ sweepnslash.config.operator.debug.tooltip=Chế độ gỡ lỗi dành cho nhà 
 
 ## Server Toggles
 sweepnslash.config.server.header=Tùy Chọn Máy Chủ
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=Yêu Cầu Hồi Chiêu Cho Rìu Để Phá Khiên
 sweepnslash.config.server.shieldbreak.tooltip=Nếu bật, rìu chỉ phá khiên khi hồi chiêu được 84.8%%.
 sweepnslash.config.server.saturation=Hồi Máu Bằng Độ Bão Hoà

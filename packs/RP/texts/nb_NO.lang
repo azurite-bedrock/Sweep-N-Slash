@@ -18,6 +18,8 @@ sweepnslash.config.operator.debug=Slå feilsøkingsmodus av/på
 sweepnslash.config.operator.debug.tooltip=Feilsøkingsmodus for utviklere og skapere. Skriver ut diverse informasjon i innholdsloggen og aktiverer DPS-testeren ('sns:testdamage' skripthendelse).
 
 sweepnslash.config.server.header=Serverinnstillinger
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=Krev ladet økseangrep for å bryte skjolde
 sweepnslash.config.server.shieldbreak.tooltip=Hvis aktivert, deaktiverer økser skjolde bare hvis angreiperens avkjøling er over 84,8%%.
 sweepnslash.config.server.saturation=Metningsleging

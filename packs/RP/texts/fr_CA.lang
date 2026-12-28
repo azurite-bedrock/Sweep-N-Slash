@@ -18,6 +18,8 @@ sweepnslash.config.operator.debug=Activer/désactiver le mode débogage
 sweepnslash.config.operator.debug.tooltip=Bascule le mode débogage pour les développeurs et créateurs. Affiche diverses informations dans le journal de contenu, et active le testeur de DPS (événement script 'sns:testdamage').
 
 sweepnslash.config.server.header=Options du serveur
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=Exiger des haches chargées pour briser les boucliers
 sweepnslash.config.server.shieldbreak.tooltip=Si activé, les haches désactivent les boucliers uniquement si la charge de recharge de l'attaquant est supérieure à 84,8%%.
 sweepnslash.config.server.saturation=Guérison par saturation

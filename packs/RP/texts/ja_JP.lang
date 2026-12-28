@@ -18,6 +18,8 @@ sweepnslash.config.operator.debug=デバッグモードの切り替え
 sweepnslash.config.operator.debug.tooltip=開発者やクリエイター向けのデバッグモード切り替えです。コンテンツログにさまざまな情報を出力し、DPSテスター（'sns:testdamage'スクリプトイベント）を有効にします。
 
 sweepnslash.config.server.header=サーバー設定
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=盾を壊すのに蓄力した斧が必要
 sweepnslash.config.server.shieldbreak.tooltip=有効にすると、攻撃者のクールダウンチャージが84.8%%を超えている場合のみ、斧で盾を無効化できます。
 sweepnslash.config.server.saturation=満腹度による回復

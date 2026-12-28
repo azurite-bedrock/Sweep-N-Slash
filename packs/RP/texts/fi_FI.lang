@@ -18,6 +18,8 @@ sweepnslash.config.operator.debug=Kytke virheenkorjaustila
 sweepnslash.config.operator.debug.tooltip=Virheenkorjaustilan kytkin kehittäjille ja luojille. Tulostaa erilaisia tietoja sisältölokiin ja ottaa käyttöön DPS-testerin ('sns:testdamage'-skriptitapahtuma).
 
 sweepnslash.config.server.header=Palvelimen kytkimet
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=Vaadi ladattu kirves kilven murtamiseen
 sweepnslash.config.server.shieldbreak.tooltip=Jos käytössä, kirves poistaa kilven käytöstä vain jos hyökkääjän lataustaso on yli 84.8%%.
 sweepnslash.config.server.saturation=Kylläisyysparannus

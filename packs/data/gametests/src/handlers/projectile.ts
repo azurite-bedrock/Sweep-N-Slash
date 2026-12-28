@@ -1,8 +1,9 @@
-import { Player, world } from '@minecraft/server';
+import { ItemStack, Player, system, world } from '@minecraft/server';
 import { Sounds } from '../Files.ts';
 import { isTeam } from '../shared/team.ts';
-import { getItemStats, itemHasFlag } from '../stats/item.ts';
+import { itemHasFlag } from '../stats/item.ts';
 import { Game } from '../shared/game.ts';
+import { getStatus } from '../shared/status.ts';
 
 export function registerProjectileHandlers(): void {
     world.afterEvents.projectileHitEntity.subscribe((event) => {
@@ -33,10 +34,12 @@ export function registerProjectileHandlers(): void {
         const owner = projectileComp?.owner;
         if (!owner) return;
 
-        const { item, stats } = getItemStats(owner as Player);
-        if (stats?.noInherit || (item && itemHasFlag(item, 'no_inherit'))) return;
-
         const ownerVel = owner.getVelocity();
-        entity.applyImpulse(ownerVel);
+        system.run(() => {
+            const status = getStatus(owner as Player);
+            const item = status.usedItemStack;
+            if (itemHasFlag(item as ItemStack, 'no_inherit')) return;
+            entity.applyImpulse(ownerVel);
+        });
     });
 }

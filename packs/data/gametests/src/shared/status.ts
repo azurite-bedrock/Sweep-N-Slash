@@ -1,4 +1,4 @@
-import { Entity, Player } from '@minecraft/server';
+import { Entity, ItemStack, Player } from '@minecraft/server';
 
 export interface PlayerStatus {
     sprintKnockbackHitUsed: boolean;
@@ -10,6 +10,8 @@ export interface PlayerStatus {
     chargeAttacking: boolean;
     showBar: boolean;
     holdInteract: boolean;
+    interactingItemStack: ItemStack;
+    usedItemStack: ItemStack;
     leftClick: boolean;
     rightClick: boolean;
     lastSelectedItem: unknown;
@@ -34,6 +36,8 @@ function initializePlayerStatus(entity: Entity): PlayerStatus {
         chargeAttacking: false,
         showBar: true,
         holdInteract: false,
+        interactingItemStack: new ItemStack('minecraft:air'),
+        usedItemStack: new ItemStack('minecraft:air'),
         leftClick: false,
         rightClick: false,
         lastSelectedItem: undefined,

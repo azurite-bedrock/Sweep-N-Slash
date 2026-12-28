@@ -22,6 +22,7 @@ import { sweep } from './sweep.ts';
 import { shieldBlock } from './shields.ts';
 import { Sounds } from '../Files.ts';
 import { lastAttackMap, playerHitMap, rawDamageMap } from '../shared/entityState.ts';
+import { WorldProperties } from '../shared/game.ts';
 
 export class CombatManager {
     static attack(eventData: { player: Player; target: mc.Entity; currentTick: number }) {
@@ -119,11 +120,13 @@ export class CombatManager {
         const inanimateTarget = inanimate(target, { excludeTypes: ['minecraft:armor_stand'] });
         const knockback = (enchantLevel(item, 'knockback') ?? 0) + (sprintKB ? 1 : 0);
 
-        setLastShieldTime(player, currentTick);
-        player.startItemCooldown(
-            'minecraft:shield',
-            player.getItemCooldown('minecraft:shield') || 1,
-        );
+        if (!world.getDynamicProperty(WorldProperties.Offhand)) {
+            setLastShieldTime(player, currentTick);
+            player.startItemCooldown(
+                'minecraft:shield',
+                player.getItemCooldown('minecraft:shield') || 1,
+            );
+        }
         const shieldBlocked = shieldBlock(currentTick, player, target, stats, {
             disable: true,
         });

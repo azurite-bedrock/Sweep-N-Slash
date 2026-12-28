@@ -18,6 +18,8 @@ sweepnslash.config.operator.debug=Включи/Изключи Режим за О
 sweepnslash.config.operator.debug.tooltip=Превключвател на режим за отстраняване на грешки за разработчици и създатели. Отпечатва различна информация в Content Log и активира тестера на DPS (скриптово събитие 'sns:testdamage').
 
 sweepnslash.config.server.header=Настройки на Сървъра
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=Изискване на Заредени Брадви за Разбиване на Щитове
 sweepnslash.config.server.shieldbreak.tooltip=Ако е активирано, брадвите деактивират щитовете само ако зарядът на охлаждане на атакуващия е над 84,8%%.
 sweepnslash.config.server.saturation=Лечение чрез Насищане

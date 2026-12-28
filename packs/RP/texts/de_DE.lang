@@ -18,6 +18,8 @@ sweepnslash.config.operator.debug=Debug-Modus umschalten
 sweepnslash.config.operator.debug.tooltip=Debug-Modus für Entwickler und Ersteller. Gibt verschiedene Informationen im Content Log aus und aktiviert den DPS-Tester ('sns:testdamage' Skript-Ereignis).
 
 sweepnslash.config.server.header=Server-Einstellungen
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=Aufgeladene Äxte zum Schildbrechen erforderlich
 sweepnslash.config.server.shieldbreak.tooltip=Falls aktiviert, deaktivieren Äxte Schilde nur, wenn die Aufladezeit des Angreifers über 84,8%% liegt.
 sweepnslash.config.server.saturation=Sättigungsheilung

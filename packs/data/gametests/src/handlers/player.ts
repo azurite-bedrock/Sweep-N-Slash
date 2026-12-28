@@ -4,9 +4,15 @@ import { itemHasFlag } from '../stats/item.ts';
 import { inventoryAddLore } from '../shared/lore.ts';
 
 export function registerPlayerHandlers(): void {
+    world.afterEvents.itemUse.subscribe(({ source: player, itemStack }) => {
+        const status = getStatus(player);
+        status.usedItemStack = itemStack;
+    });
+
     world.afterEvents.itemStartUse.subscribe(({ source: player, itemStack }) => {
         const status = getStatus(player);
         status.holdInteract = true;
+        status.interactingItemStack = itemStack;
         if (itemStack && itemHasFlag(itemStack, 'kinetic_weapon'))
             status.chargeAttacking = true;
     });

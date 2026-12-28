@@ -58,6 +58,17 @@ export function getItemStats(
     return { equippableComp, item, stats: statsToReturn };
 }
 
+export function getItemFromHands(entity: Entity): {
+    mainhand: ItemStack | undefined;
+    offhand: ItemStack | undefined;
+} {
+    const equippableComp = entity.getComponent('equippable');
+    const mainhandItem = equippableComp?.getEquipment(EquipmentSlot.Mainhand);
+    const offhandItem = equippableComp?.getEquipment(EquipmentSlot.Offhand);
+
+    return { mainhand: mainhandItem, offhand: offhandItem };
+}
+
 export function hasItemFlag(entity: Entity, flag: string): boolean {
     const { item, stats } = getItemStats(entity);
     const customComponentParameters =

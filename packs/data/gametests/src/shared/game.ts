@@ -33,6 +33,7 @@ export const enum WorldProperties {
     DebugMode = 'debug_mode',
     ShieldBreakSpecial = 'shieldBreakSpecial',
     SaturationHealing = 'saturationHealing',
+    Offhand = 'offhand',
 }
 
 export const Game = {

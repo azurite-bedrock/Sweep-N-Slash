@@ -11,6 +11,9 @@ export function initWorldProperties(): void {
     if (world.getDynamicProperty(WorldProperties.AddonToggle) == undefined) {
         world.setDynamicProperty(WorldProperties.AddonToggle, true);
     }
+    if (world.getDynamicProperty(WorldProperties.Offhand) == undefined) {
+        world.setDynamicProperty(WorldProperties.Offhand, false);
+    }
     if (world.getDynamicProperty(WorldProperties.ShieldBreakSpecial) == undefined) {
         world.setDynamicProperty(WorldProperties.ShieldBreakSpecial, false);
     }

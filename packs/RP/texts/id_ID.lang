@@ -18,6 +18,8 @@ sweepnslash.config.operator.debug=Aktifkan/Nonaktifkan Mode Debug
 sweepnslash.config.operator.debug.tooltip=Pengalih mode debug untuk pengembang dan pembuat konten. Mencetak berbagai informasi di Content Log, dan mengaktifkan penguji DPS (acara skrip 'sns:testdamage').
 
 sweepnslash.config.server.header=Pengaturan Server
+sweepnslash.config.server.offhand=Off-hand Parity
+sweepnslash.config.server.offhand.tooltip=If enabled, the add-on assumes that §aOff-hand Parity §rexperimental feature is enabled (or Off-hand Parity becomes stable) and adjusts the add-on's mechanics accordingly. §mIt's highly recommended to enable this option if Off-hand Parity is featured.
 sweepnslash.config.server.shieldbreak=Kapak Harus Terisi Penuh untuk Merusak Perisai
 sweepnslash.config.server.shieldbreak.tooltip=Jika diaktifkan, kapak hanya bisa menonaktifkan perisai apabila pengisian ulang serangan penyerang di atas 84.8%%.
 sweepnslash.config.server.saturation=Penyembuhan dengan Saturasi

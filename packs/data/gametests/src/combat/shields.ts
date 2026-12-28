@@ -3,17 +3,25 @@ import { Vec3 } from '@bedrock-oss/bedrock-boost';
 import { getStatus } from '../shared/status.ts';
 import { hasItemFlag } from '../stats/item.ts';
 import { specialValid } from './checks.ts';
+import { WorldProperties } from '../shared/game.ts';
 
 export function shield(target: Entity): boolean {
     if (!(target instanceof Player)) return false;
     const slots = [EquipmentSlot.Mainhand, EquipmentSlot.Offhand];
     const targetEquippable = target.getComponent('equippable');
     const shieldCooldown = target.getItemCooldown('minecraft:shield');
+    const status = getStatus(target);
 
     for (const slot of slots) {
         const shieldItem = targetEquippable?.getEquipment(slot)?.typeId === 'minecraft:shield';
         const isRiding = target.getComponent('riding')?.isValid ?? false;
-        if (shieldItem && (target.isSneaking || isRiding) && shieldCooldown == 0) {
+        let isHoldingShield = target.isSneaking || isRiding;
+        if (world.getDynamicProperty(WorldProperties.Offhand)) {
+            isHoldingShield =
+                status.holdInteract &&
+                status.interactingItemStack?.typeId === 'minecraft:shield';
+        }
+        if (shieldItem && isHoldingShield && shieldCooldown == 0) {
             return true;
         }
     }
@@ -44,7 +52,10 @@ export function shieldBlock(
 
     if (target instanceof Player && target.getGameMode() == GameMode.Creative) return false;
 
-    if (world.getDynamicProperty('shieldBreakSpecial') && player instanceof Player) {
+    if (
+        world.getDynamicProperty(WorldProperties.ShieldBreakSpecial) &&
+        player instanceof Player
+    ) {
         specialValidResult = specialValid(currentTick, player, stats);
     }
 
