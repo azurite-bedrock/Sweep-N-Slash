@@ -7,21 +7,6 @@ This is a list of frequently made suggestions. Broad categories are:
 
 ### Parity
 
-#### Attack animations: Desired but will not add for now
-This is one of the features that we really want, but the  maintenance cost of current "best" method is too high, as it requires us to add attachments for every single items.
-
-#### Ability to use items in Offhand: Not from this add-on
-Adding Offhand support for mobile users is very tricky. It is simply not possible for us to implement it in a way that everyone would like.
-
-Mojang developers are considering implementation of Offhand support. But it hasn't been fully planned yet. According to one of the Mojangsters in Bedrock Add-Ons Discord server:
->"This is just very early investigations into the problem space and needs to prepare for planning. Nothing being worked on yet."
->— Anjku
-
-#### Holding interact (right-click) for shield: No
-Shield in Java Edition requires holding interact to use, while Bedrock Edition uses sneaking. The reason why Bedrock uses sneaking is mainly due to the environment that many players are in: Touchscreen.
-  - For Tap-to-Interact, holding interact is not feasible in this control scheme.
-  - For Action Buttons, it can be overwhelming since touchscreen control does not have as much freedom as other control methods.
-
 #### Sweeping Edge enchantment: Yes but will not add for now
 This is very desired, but unless Bedrock gets official custom enchantment, it will not be added. Until then, all the sweep attacks will have Sweeping Edge I property by default.
 
